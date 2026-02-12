@@ -1,0 +1,123 @@
+:root {
+  --primaria: #1e4e9e;       /* Azul moderno */
+  --offwhite: #f9f9f9;       /* Fundo suave */
+  --cinza-escuro: #2c2c2c;   /* Texto principal */
+  --cinza-claro: #d8d8d8;    /* Bordas e separadores */
+
+  font-family: 'Helvetica Neue', Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* =========================
+   RESET
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* =========================
+   BODY
+========================= */
+body {
+  background-color: var(--offwhite);
+  display: flex;
+  justify-content: center;
+  padding: 60px 20px;
+  color: var(--cinza-escuro);
+  line-height: 1.7;
+}
+
+/* =========================
+   CONTAINER PRINCIPAL
+========================= */
+#root > div {
+  width: 100%;
+  max-width: 800px;
+  background: #ffffff;
+  padding: 60px 50px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#root > div:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   TÍTULO PRINCIPAL
+========================= */
+h1 {
+  font-size: 46px;
+  color: var(--primaria);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  font-weight: 700;
+}
+
+/* =========================
+   NOME
+========================= */
+h2 {
+  font-size: 30px;
+  margin-bottom: 28px;
+  color: var(--primaria);
+  font-weight: 500;
+}
+
+/* =========================
+   SUBTÍTULOS
+========================= */
+h3 {
+  color: var(--primaria);
+  margin-top: 45px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid var(--cinza-claro);
+  padding-bottom: 6px;
+  font-weight: 500;
+}
+
+/* =========================
+   TEXTOS
+========================= */
+p {
+  margin-bottom: 14px;
+  font-size: 16px;
+}
+
+strong {
+  color: var(--primaria);
+}
+
+/* =========================
+   LISTAS
+========================= */
+ul {
+  padding-left: 25px;
+  margin-bottom: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+  font-size: 16px;
+  position: relative;
+  padding-left: 12px;
+  transition: color 0.3s ease;
+}
+
+li::before {
+  content: '•';
+  color: var(--primaria);
+  position: absolute;
+  left: 0;
+  font-size: 18px;
+}
+
+li:hover {
+  color: var(--primaria);
+  cursor: pointer;
+}
